@@ -1,0 +1,8 @@
+fire
+scikit-image
+monai==1.3.0
+wandb
+pandas
+numpy
+natsort
+matplotlib
